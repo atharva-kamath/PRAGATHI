@@ -1,0 +1,9 @@
+{
+  "name": "Pragathi",
+  "description": "Next-generation AI Smart City reporting platform. Report accidents, infrastructure issues, and emergencies with real-time AI analysis and categorization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
